@@ -150,9 +150,3 @@ Siga as instruções específicas de cada plataforma.
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
-
-## 📞 Suporte
-
-- 📧 Email: suporte@exemplo.com
-- 💬 Discord: [Link do servidor]
-- 📖 Documentação: [Link da documentação]
